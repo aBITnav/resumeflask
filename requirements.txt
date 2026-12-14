@@ -1,9 +1,4 @@
-click==8.0.3
-Flask==2.0.2
-gunicorn==20.1.0
-itsdangerous==2.0.1
-Jinja2==3.0.3
-MarkupSafe==2.0.1
-pdfminer==20191125
-pycryptodome==3.12.0
-Werkzeug==2.0.2
+Flask>=3.0
+pdfminer.six>=20240706
+gunicorn>=22.0
+pytest>=8.0
